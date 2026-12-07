@@ -1,0 +1,34 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="TV Nasional", TVRI Nasional
+https://tvri.go.id
+
+#EXTINF:-1 group-title="TV Nasional", TVRI World
+https://tvri.go.id
+
+#EXTINF:-1 group-title="TV Nasional", TVRI Sport
+https://tvri.go.id
+
+#EXTINF:-1 group-title="Berita", CNN Indonesia
+https://cnnindonesia.com
+
+#EXTINF:-1 group-title="Berita", CNBC Indonesia
+https://cnbcindonesia.com
+
+#EXTINF:-1 group-title="Berita", Kompas TV
+https://kompas.tv
+
+#EXTINF:-1 group-title="Berita", Metro TV
+https://medcom.id
+
+#EXTINF:-1 group-title="Berita", BeritaSatu (BTV)
+https://beritasatumedia.com
+
+#EXTINF:-1 group-title="Anak-Anak", Mentari TV / Kartun (Contoh KTV Lokal)
+http://192.168.1
+
+#EXTINF:-1 group-title="Pengetahuan & Dunia", DW English
+https://akamaized.net
+
+#EXTINF:-1 group-title="Pengetahuan & Dunia", CNA News
+https://cloudfront.net
